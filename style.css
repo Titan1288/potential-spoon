@@ -1,0 +1,103 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 40px;
+  transition: background 1s ease;
+}
+
+/* container */
+#container {
+  max-width: 750px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+/* football mode */
+.football-mode {
+  background: #111827;
+}
+
+/* love mode */
+.love-mode {
+  background: rgba(255, 255, 255, 0.85);
+  color: #2b2b2b;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* hearts appear ONLY in love mode */
+.love-mode::before {
+  content: "💖 💕 💗 💓 💘 💞";
+  position: fixed;
+  top: -10px;
+  left: 0;
+  width: 100%;
+  font-size: 26px;
+  opacity: 0.3;
+  animation: floatHearts 12s linear infinite;
+}
+
+@keyframes floatHearts {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+
+button {
+  padding: 12px 26px;
+  font-size: 16px;
+  margin: 15px;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#advancedBtn, #moreBtn, #yesBtn {
+  background: linear-gradient(135deg, #ff4d6d, #ff758f);
+  color: white;
+}
+
+#noBtn {
+  background: #adb5bd;
+  color: white;
+}
+
+#stats p {
+  background: #fff0f3;
+  color: #2b2b2b;
+  padding: 14px 18px;
+  border-radius: 15px;
+  margin: 12px 0;
+  text-align: left;
+}
+
+.hidden {
+  display: none;
+}
+
+.name {
+  font-size: 42px;
+  color: #ff4d6d;
+}
+
+#celebration {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, #ff4d6d, #ffb3c6);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.yay {
+  font-size: 72px;
+  color: white;
+  animation: pulse 0.6s infinite alternate;
+}
+
+@keyframes pulse {
+  from { transform: scale(1); }
+  to { transform: scale(1.15); }
+}

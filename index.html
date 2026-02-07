@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Football Stats</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="container" class="football-mode">
+
+    <h1 id="title">Football Stats</h1>
+    <p id="subtitle">Premier League • Advanced Analytics</p>
+
+    <button id="advancedBtn" onclick="showStats()">View Advanced Stats</button>
+
+    <!-- ROM-COM STATS -->
+    <div id="stats" class="hidden">
+
+      <p>🏃 <b>Distance Covered:</b><br>
+      Would cross cities just to see you for 5 minutes.</p>
+
+      <p>🧪 <b>Chemistry Rating:</b><br>
+      Off the charts. Scientists confused.</p>
+
+      <p>⏱ <b>Extra Time Needed:</b><br>
+      Only to spend more time with you.</p>
+
+      <p>🧠 <b>Decision Making:</b><br>
+      Best one yet: choosing you.</p>
+
+      <p>🏟 <b>Rival Analysis:</b><br>
+      Man City have possession.<br>
+      Liverpool have history.<br>
+      <b>You have my attention.</b></p>
+
+      <p>🔄 <b>Transfer Window Status:</b><br>
+      Closed. I’m not looking anymore.</p>
+
+      <p>📝 <b>Contract Length:</b><br>
+      Hopefully long-term.</p>
+
+      <p>❤️ <b>Possession Stats:</b><br>
+      You control my heart 100%.</p>
+
+      <p>💰 <b>Most Valuable Signing:</b><br>
+      You.</p>
+
+      <p>🏆 <b>Biggest Win:</b><br>
+      You.</p>
+
+      <p>😏 <b>Title Race Logic:</b><br>
+      I thought if you were the Prem trophy and I Tottenham…<br>
+      but if you say yes today, I’ll become Man United.</p>
+
+      <button id="moreBtn" onclick="showFinal()">
+        View EVEN MORE advanced stats
+      </button>
+    </div>
+
+    <!-- FINAL QUESTION -->
+    <div id="final" class="hidden">
+      <h2>Player of the Season</h2>
+      <h1 class="name">Lavanya</h1>
+
+      <h2>Will you be my Valentine?</h2>
+
+      <div class="buttons">
+        <button id="yesBtn" onclick="sayYes()">Yes</button>
+        <button id="noBtn" onclick="makeYesBigger()">No</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CELEBRATION -->
+  <div id="celebration" class="hidden">
+    <h1 class="yay">YAY YAY YAY YAY YAY</h1>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
